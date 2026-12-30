@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-forest: #0B4A3C;
+    --color-forest-dark: #083A2F;
+    --color-mint: #E3F1E9;
+    --color-mint-2: #CFE6DA;
+    --color-cream: #F7F6F1;
+    --color-amber: #E9B75A;
+    --color-amber-dark: #D9A548;
+    --color-ink: #1C2B27;
+    --color-muted: #6B7A75;
+}
+
+@layer base {
+    html {
+        -webkit-font-smoothing: antialiased;
+    }
+    body {
+        @apply bg-cream text-ink font-sans;
+    }
+    :focus-visible {
+        outline: 2px solid var(--color-forest);
+        outline-offset: 2px;
+    }
+}
+
+@layer components {
+    .card {
+        @apply bg-white rounded-3xl border border-black/5 shadow-[0_1px_2px_rgba(16,40,34,0.04),0_8px_24px_-12px_rgba(16,40,34,0.12)];
+    }
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none;
+    }
+    .btn-forest {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none bg-forest text-white hover:bg-forest-dark;
+    }
+    .btn-amber {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none bg-amber text-forest-dark hover:bg-amber-dark;
+    }
+    .btn-outline {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none border border-forest/20 bg-white text-forest hover:bg-mint;
+    }
+    .btn-ghost {
+        @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none text-forest hover:bg-mint;
+    }
+    .input {
+        @apply w-full rounded-xl border border-black/10 bg-white px-4 py-2.5 text-sm text-ink placeholder:text-muted/60 focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/20;
+    }
+    .label {
+        @apply block text-sm font-medium text-ink mb-1.5;
+    }
+    .chip {
+        @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold;
+    }
+}
