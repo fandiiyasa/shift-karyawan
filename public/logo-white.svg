@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 64" role="img" aria-label="Jadwal Shift — Penyusun jadwal toko">
+  <g>
+    <rect width="64" height="64" rx="18" fill="#E3F1E9"/>
+    <g fill="none" stroke="#0B4A3C" stroke-width="5" stroke-linecap="round">
+      <path d="M17 32a15 15 0 0 1 13-14.8"/>
+      <path d="M47 32a15 15 0 0 1-13 14.8"/>
+    </g>
+    <path d="M29.5 12.8 38.5 17l-9 4.2Z" fill="#D9A548"/>
+    <path d="M34.5 51.2 25.5 47l9-4.2Z" fill="#D9A548"/>
+    <circle cx="32" cy="32" r="4" fill="#D9A548"/>
+  </g>
+  <text x="80" y="36" font-family="'Plus Jakarta Sans Variable','Plus Jakarta Sans',system-ui,sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Jadwal Shift</text>
+  <text x="80" y="54" font-family="'Plus Jakarta Sans Variable','Plus Jakarta Sans',system-ui,sans-serif" font-size="10.5" font-weight="500" fill="#CFE6DA">Penyusun jadwal toko</text>
+</svg>

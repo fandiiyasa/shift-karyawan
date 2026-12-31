@@ -4,6 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ $title ?? 'Jadwal Shift Karyawan' }}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-cream">
@@ -12,12 +14,7 @@
         <aside class="hidden md:flex w-64 shrink-0 flex-col bg-forest text-white">
             <div class="p-6">
                 <div class="flex items-center gap-3">
-                    <span class="flex h-10 w-10 items-center justify-center rounded-2xl bg-mint text-forest">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5" aria-hidden="true">
-                            <rect x="3" y="4" width="18" height="17" rx="3"/>
-                            <path d="M3 9h18M8 2v4M16 2v4"/>
-                        </svg>
-                    </span>
+                    <x-logo class="h-10 w-10 shrink-0" tone="on-dark" />
                     <div>
                         <p class="text-base font-bold leading-tight">Jadwal Shift</p>
                         <p class="text-xs text-mint/80">Store Manager</p>
@@ -60,7 +57,10 @@
         <div class="flex min-w-0 flex-1 flex-col">
             <header class="bg-forest px-4 pt-4 pb-3 text-white md:hidden">
                 <div class="flex items-center justify-between">
-                    <p class="text-base font-bold">Jadwal Shift</p>
+                    <a href="/dashboard" class="flex items-center gap-2.5">
+                        <x-logo class="h-9 w-9 shrink-0" tone="on-dark" />
+                        <span class="text-base font-bold">Jadwal Shift</span>
+                    </a>
                     <form action="/logout" method="POST">
                         @csrf
                         <button type="submit" class="rounded-full bg-white/10 px-3 py-1 text-xs font-medium">Logout</button>

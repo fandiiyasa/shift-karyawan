@@ -2,12 +2,7 @@
     <!-- Panel brand -->
     <div class="relative hidden overflow-hidden bg-forest p-12 text-white lg:flex lg:flex-col lg:justify-between">
         <div class="flex items-center gap-3">
-            <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-mint text-forest">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-6 w-6" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="17" rx="3"/>
-                    <path d="M3 9h18M8 2v4M16 2v4"/>
-                </svg>
-            </span>
+            <x-logo class="h-11 w-11 shrink-0" tone="on-dark" />
             <span class="text-lg font-bold">Jadwal Shift</span>
         </div>
 
@@ -30,13 +25,9 @@
     <div class="flex min-h-screen items-center justify-center p-6">
         <div class="w-full max-w-md">
             <div class="mb-8 lg:hidden">
-                <span class="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-forest text-mint">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-6 w-6" aria-hidden="true">
-                        <rect x="3" y="4" width="18" height="17" rx="3"/>
-                        <path d="M3 9h18M8 2v4M16 2v4"/>
-                    </svg>
-                </span>
+                <x-logo class="mb-4 h-12 w-12" />
                 <h1 class="text-2xl font-bold text-ink">Jadwal Shift</h1>
+                <p class="mt-0.5 text-sm text-muted">Penyusun jadwal toko</p>
             </div>
 
             <h2 class="text-2xl font-bold text-ink">Masuk sebagai Store Manager</h2>
